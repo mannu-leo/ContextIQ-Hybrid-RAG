@@ -1,0 +1,21 @@
+question,pages
+What does int do to the fractional part of a floating-point value?,39
+What information is inside a frame in a stack diagram?,45
+What stops infinite recursion in Python?,67
+How can I leave a loop halfway through its body?,88
+Why does the square root algorithm use epsilon?,89
+Why can’t I replace one character of a string by assigning to its index?,96
+How does the word list example remove the newline after readline?,106
+Why does assigning t = t.sort() lose my list reference?,114|121
+"If b = a and I mutate the list through b, why does a change too?",118|119
+Why are lists unsuitable as dictionary keys?,130
+How does memoization avoid repeated work in recursive Fibonacci?,131|132
+What punctuation makes a one-element tuple?,137
+How many pairs does zip produce for sequences of unequal length?,141
+What does the pickle module do for storing objects in a database?,164
+How does deepcopy differ from a shallow copy for nested objects?,174
+What should the __str__ method return?,187
+What does defaultdict do when a missing key is accessed with brackets?,210|211
+Why do programmers analyze algorithms before choosing a design?,223
+What condition must a sequence satisfy for bisection search?,227
+What is the time complexity of bisection search?,227

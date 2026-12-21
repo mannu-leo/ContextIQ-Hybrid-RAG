@@ -1,0 +1,81 @@
+﻿mode,id,question,reference,target_pages,retrieved_pages,rank,library_words,selected_words,fresh_ms,cache_us
+BM25,1,What does int do to the fractional part of a floating-point value?,It truncates toward zero rather than rounding to the nearest integer.,39,39 / 29 / 26 / 26 / 236,1,82343,539,24.1148,0.19
+BM25,2,What information is inside a frame in a stack diagram?,Parameters and local variables. The function name labels the frame.,45,45 / 45 / 66 / 66 / 48,1,82343,550,81.2917,0.19
+BM25,3,What stops infinite recursion in Python?,Python raises an error at its recursion limit.,67,67 / 217 / 67 / 217 / 66,1,82343,543,22.2672,0.14
+BM25,4,How can I leave a loop halfway through its body?,Use break to leave the enclosing loop.,88,53 / 87 / 53 / 226 / 113,0,82343,550,19.9799,0.14
+BM25,5,Why does the square root algorithm use epsilon?,It stops when successive approximations are sufficiently close.,89,89 / 16 / 88 / 89 / 91,1,82343,479,19.909,0.13
+BM25,6,Why can’t I replace one character of a string by assigning to its index?,Strings are immutable. Build a new string.,96,93 / 93 / 96 / 94 / 116,3,82343,550,29.7876,0.141
+BM25,7,How does the word list example remove the newline after readline?,Call strip on the line.,106,105 / 105 / 239 / 106 / 197,4,82343,485,19.9954,0.13
+BM25,8,Why does assigning t = t.sort() lose my list reference?,sort modifies the list in place and returns None.,114 / 121,120 / 121 / 118 / 112 / 120,2,82343,550,19.2306,0.14
+BM25,9,"If b = a and I mutate the list through b, why does a change too?",Both names refer to the same mutable list.,118 / 119,119 / 86 / 225 / 114 / 114,1,82343,550,25.1451,0.161
+BM25,10,Why are lists unsuitable as dictionary keys?,Lists are mutable and unhashable. A changing key could invalidate lookup.,130,125 / 210 / 142 / 134 / 129,0,82343,490,14.9068,0.13
+BM25,11,How does memoization avoid repeated work in recursive Fibonacci?,Look up previously computed results in a dictionary before recursing.,131 / 132,79 / 80 / 131 / 57 / 214,3,82343,486,23.9234,0.12
+BM25,12,What punctuation makes a one-element tuple?,A trailing comma. Parentheses alone are insufficient.,137,138 / 147 / 138 / 141 / 153,0,82343,492,22.432,0.15
+BM25,13,How many pairs does zip produce for sequences of unequal length?,It stops at the shorter input by default.,141,141 / 140 / 141 / 142 / 141,1,82343,540,24.8722,0.16
+BM25,14,What does the pickle module do for storing objects in a database?,It serializes objects to bytes and reconstructs them later.,164,159 / 164 / 164 / 164 / 163,2,82343,544,28.8718,0.15
+BM25,15,How does deepcopy differ from a shallow copy for nested objects?,Deep copying recursively copies referenced objects. A shallow copy shares nested references.,174,175 / 174 / 174 / 175 / 174,2,82343,434,25.5397,0.12
+BM25,16,What should the __str__ method return?,A string representation of the object.,187,187 / 211 / 197 / 192 / 188,1,82343,502,18.1533,0.15
+BM25,17,What does defaultdict do when a missing key is accessed with brackets?,With a factory configured it creates and stores a default value.,210 / 211,210 / 210 / 112 / 93 / 125,1,82343,526,23.1134,0.16
+BM25,18,Why do programmers analyze algorithms before choosing a design?,To predict and compare performance and guide design choices.,223,224 / 223 / 224 / 29 / 152,2,82343,550,21.7481,0.121
+BM25,19,What condition must a sequence satisfy for bisection search?,The sequence must already be ordered.,227,227 / 242 / 227 / 90 / 233,1,82343,550,25.5635,0.12
+BM25,20,What is the time complexity of bisection search?,"Logarithmic, O(log n).",227,227 / 227 / 228 / 233 / 123,1,82343,550,20.7801,0.13
+Semantic,1,What does int do to the fractional part of a floating-point value?,It truncates toward zero rather than rounding to the nearest integer.,39,39 / 61 / 29 / 88 / 89,1,82343,457,29.8098,0.18
+Semantic,2,What information is inside a frame in a stack diagram?,Parameters and local variables. The function name labels the frame.,45,45 / 45 / 66 / 78 / 14,1,82343,550,37.3839,0.18
+Semantic,3,What stops infinite recursion in Python?,Python raises an error at its recursion limit.,67,67 / 66 / 67 / 218 / 88,1,82343,543,26.767,0.201
+Semantic,4,How can I leave a loop halfway through its body?,Use break to leave the enclosing loop.,88,53 / 88 / 88 / 87 / 91,2,82343,483,32.8387,0.18
+Semantic,5,Why does the square root algorithm use epsilon?,It stops when successive approximations are sufficiently close.,89,89 / 88 / 91 / 16 / 91,1,82343,479,51.89,0.18
+Semantic,6,Why can’t I replace one character of a string by assigning to its index?,Strings are immutable. Build a new string.,96,96 / 96 / 93 / 93 / 94,1,82343,550,51.4005,0.19
+Semantic,7,How does the word list example remove the newline after readline?,Call strip on the line.,106,106 / 105 / 166 / 105 / 120,1,82343,389,65.6031,0.19
+Semantic,8,Why does assigning t = t.sort() lose my list reference?,sort modifies the list in place and returns None.,114 / 121,121 / 121 / 114 / 120 / 120,1,82343,506,63.7549,0.191
+Semantic,9,"If b = a and I mutate the list through b, why does a change too?",Both names refer to the same mutable list.,118 / 119,119 / 118 / 86 / 118 / 118,1,82343,550,26.0551,0.18
+Semantic,10,Why are lists unsuitable as dictionary keys?,Lists are mutable and unhashable. A changing key could invalidate lookup.,130,130 / 130 / 130 / 125 / 143,1,82343,492,14.1462,0.181
+Semantic,11,How does memoization avoid repeated work in recursive Fibonacci?,Look up previously computed results in a dictionary before recursing.,131 / 132,131 / 131 / 131 / 80 / 214,1,82343,447,15.2722,0.19
+Semantic,12,What punctuation makes a one-element tuple?,A trailing comma. Parentheses alone are insufficient.,137,137 / 137 / 137 / 138 / 142,1,82343,475,10.3515,0.19
+Semantic,13,How many pairs does zip produce for sequences of unequal length?,It stops at the shorter input by default.,141,140 / 141 / 141 / 141 / 244,2,82343,505,10.7339,0.191
+Semantic,14,What does the pickle module do for storing objects in a database?,It serializes objects to bytes and reconstructs them later.,164,164 / 164 / 163 / 163 / 164,1,82343,550,21.886,0.181
+Semantic,15,How does deepcopy differ from a shallow copy for nested objects?,Deep copying recursively copies referenced objects. A shallow copy shares nested references.,174,175 / 174 / 175 / 174 / 174,2,82343,434,19.9852,0.19
+Semantic,16,What should the __str__ method return?,A string representation of the object.,187,187 / 97 / 40 / 211 / 20,1,82343,452,47.6158,0.181
+Semantic,17,What does defaultdict do when a missing key is accessed with brackets?,With a factory configured it creates and stores a default value.,210 / 211,125 / 130 / 210 / 127 / 210,3,82343,471,63.7154,0.201
+Semantic,18,Why do programmers analyze algorithms before choosing a design?,To predict and compare performance and guide design choices.,223,223 / 90 / 225 / 225 / 224,1,82343,437,21.7259,0.2
+Semantic,19,What condition must a sequence satisfy for bisection search?,The sequence must already be ordered.,227,227 / 227 / 123 / 242 / 227,1,82343,550,37.1571,0.2
+Semantic,20,What is the time complexity of bisection search?,"Logarithmic, O(log n).",227,227 / 227 / 123 / 227 / 90,1,82343,550,60.5909,0.18
+Hybrid,1,What does int do to the fractional part of a floating-point value?,It truncates toward zero rather than rounding to the nearest integer.,39,39 / 29 / 61 / 26 / 89,1,82343,539,120.7734,0.19
+Hybrid,2,What information is inside a frame in a stack diagram?,Parameters and local variables. The function name labels the frame.,45,45 / 45 / 66 / 78 / 66,1,82343,550,42.5306,0.181
+Hybrid,3,What stops infinite recursion in Python?,Python raises an error at its recursion limit.,67,67 / 66 / 67 / 218 / 217,1,82343,543,30.7603,0.19
+Hybrid,4,How can I leave a loop halfway through its body?,Use break to leave the enclosing loop.,88,53 / 87 / 88 / 88 / 113,3,82343,550,85.9895,0.18
+Hybrid,5,Why does the square root algorithm use epsilon?,It stops when successive approximations are sufficiently close.,89,89 / 88 / 16 / 91 / 89,1,82343,479,77.8789,0.181
+Hybrid,6,Why can’t I replace one character of a string by assigning to its index?,Strings are immutable. Build a new string.,96,96 / 93 / 93 / 96 / 94,1,82343,550,84.9298,0.14
+Hybrid,7,How does the word list example remove the newline after readline?,Call strip on the line.,106,106 / 105 / 105 / 166 / 239,1,82343,398,51.4606,0.191
+Hybrid,8,Why does assigning t = t.sort() lose my list reference?,sort modifies the list in place and returns None.,114 / 121,121 / 120 / 121 / 120 / 118,1,82343,540,44.2879,0.171
+Hybrid,9,"If b = a and I mutate the list through b, why does a change too?",Both names refer to the same mutable list.,118 / 119,119 / 86 / 119 / 118 / 225,1,82343,550,39.6616,0.181
+Hybrid,10,Why are lists unsuitable as dictionary keys?,Lists are mutable and unhashable. A changing key could invalidate lookup.,130,125 / 130 / 130 / 210 / 130,2,82343,492,37.2838,0.221
+Hybrid,11,How does memoization avoid repeated work in recursive Fibonacci?,Look up previously computed results in a dictionary before recursing.,131 / 132,131 / 79 / 80 / 131 / 131,1,82343,486,36.3793,0.201
+Hybrid,12,What punctuation makes a one-element tuple?,A trailing comma. Parentheses alone are insufficient.,137,138 / 137 / 138 / 137 / 147,2,82343,550,38.4168,0.181
+Hybrid,13,How many pairs does zip produce for sequences of unequal length?,It stops at the shorter input by default.,141,140 / 141 / 141 / 141 / 244,2,82343,505,73.0671,0.191
+Hybrid,14,What does the pickle module do for storing objects in a database?,It serializes objects to bytes and reconstructs them later.,164,164 / 159 / 164 / 163 / 164,1,82343,544,59.443,0.16
+Hybrid,15,How does deepcopy differ from a shallow copy for nested objects?,Deep copying recursively copies referenced objects. A shallow copy shares nested references.,174,175 / 174 / 174 / 175 / 174,2,82343,434,78.6157,0.14
+Hybrid,16,What should the __str__ method return?,A string representation of the object.,187,187 / 211 / 97 / 20 / 40,1,82343,452,49.2594,0.201
+Hybrid,17,What does defaultdict do when a missing key is accessed with brackets?,With a factory configured it creates and stores a default value.,210 / 211,210 / 125 / 210 / 130 / 125,1,82343,526,33.8338,0.191
+Hybrid,18,Why do programmers analyze algorithms before choosing a design?,To predict and compare performance and guide design choices.,223,223 / 224 / 90 / 223 / 225,1,82343,550,52.506,0.2
+Hybrid,19,What condition must a sequence satisfy for bisection search?,The sequence must already be ordered.,227,227 / 227 / 242 / 90 / 233,1,82343,550,63.2708,0.14
+Hybrid,20,What is the time complexity of bisection search?,"Logarithmic, O(log n).",227,227 / 227 / 227 / 233 / 123,1,82343,550,43.9859,0.181
+Focused,1,What does int do to the fractional part of a floating-point value?,It truncates toward zero rather than rounding to the nearest integer.,39,39 / 29 / 26 / 89 / 26,1,82343,539,2229.1151,0.19
+Focused,2,What information is inside a frame in a stack diagram?,Parameters and local variables. The function name labels the frame.,45,45 / 66 / 48 / 45 / 66,1,82343,550,1818.7276,0.22
+Focused,3,What stops infinite recursion in Python?,Python raises an error at its recursion limit.,67,67 / 67 / 217 / 66 / 217,1,82343,520,1508.2305,0.201
+Focused,4,How can I leave a loop halfway through its body?,Use break to leave the enclosing loop.,88,88 / 53 / 87 / 226 / 113,1,82343,550,1639.4487,0.17
+Focused,5,Why does the square root algorithm use epsilon?,It stops when successive approximations are sufficiently close.,89,88 / 16 / 89 / 89 / 91,3,82343,479,3101.7752,0.21
+Focused,6,Why can’t I replace one character of a string by assigning to its index?,Strings are immutable. Build a new string.,96,96 / 97 / 93 / 96 / 93,1,82343,550,2436.1574,0.21
+Focused,7,How does the word list example remove the newline after readline?,Call strip on the line.,106,105 / 105 / 106 / 197 / 154,3,82343,485,1984.7182,0.21
+Focused,8,Why does assigning t = t.sort() lose my list reference?,sort modifies the list in place and returns None.,114 / 121,121 / 114 / 120 / 121 / 120,1,82343,506,1780.0982,0.21
+Focused,9,"If b = a and I mutate the list through b, why does a change too?",Both names refer to the same mutable list.,118 / 119,119 / 119 / 118 / 86 / 114,1,82343,550,2314.174,0.22
+Focused,10,Why are lists unsuitable as dictionary keys?,Lists are mutable and unhashable. A changing key could invalidate lookup.,130,130 / 130 / 143 / 130 / 210,1,82343,492,1892.5981,0.22
+Focused,11,How does memoization avoid repeated work in recursive Fibonacci?,Look up previously computed results in a dictionary before recursing.,131 / 132,80 / 131 / 131 / 79 / 132,2,82343,486,1781.2741,0.2
+Focused,12,What punctuation makes a one-element tuple?,A trailing comma. Parentheses alone are insufficient.,137,138 / 137 / 138 / 141 / 137,2,82343,476,2141.0352,0.2
+Focused,13,How many pairs does zip produce for sequences of unequal length?,It stops at the shorter input by default.,141,140 / 141 / 141 / 141 / 18,2,82343,540,2137.8955,0.2
+Focused,14,What does the pickle module do for storing objects in a database?,It serializes objects to bytes and reconstructs them later.,164,164 / 164 / 159 / 163 / 164,1,82343,544,2243.3339,0.181
+Focused,15,How does deepcopy differ from a shallow copy for nested objects?,Deep copying recursively copies referenced objects. A shallow copy shares nested references.,174,175 / 174 / 174 / 175 / 174,2,82343,434,2338.14,0.19
+Focused,16,What should the __str__ method return?,A string representation of the object.,187,187 / 197 / 187 / 211 / 192,1,82343,502,2165.1782,0.2
+Focused,17,What does defaultdict do when a missing key is accessed with brackets?,With a factory configured it creates and stores a default value.,210 / 211,210 / 210 / 211 / 206 / 142,1,82343,541,1932.6872,0.18
+Focused,18,Why do programmers analyze algorithms before choosing a design?,To predict and compare performance and guide design choices.,223,223 / 225 / 90 / 147 / 223,1,82343,550,1530.9335,0.181
+Focused,19,What condition must a sequence satisfy for bisection search?,The sequence must already be ordered.,227,227 / 227 / 90 / 123 / 242,1,82343,550,1696.6208,0.19
+Focused,20,What is the time complexity of bisection search?,"Logarithmic, O(log n).",227,227 / 227 / 90 / 123 / 228,1,82343,550,1789.4008,0.18

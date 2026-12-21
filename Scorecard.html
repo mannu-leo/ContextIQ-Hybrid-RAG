@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ContextIQ · Think Python evaluation</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f0f4f4;color:#14313b;font:16px/1.5 system-ui,sans-serif}main{max-width:900px;margin:auto;padding:20px 14px 56px}
+header{background:#10353c;color:#fff;padding:26px;border-radius:18px}small{font-weight:700;letter-spacing:1.6px;color:#157362}header small{color:#97edd4}
+h1,h2,p{margin:6px 0 12px}h1{line-height:1.2;font-size:clamp(25px,5vw,34px)}h2{font-size:21px;line-height:1.35}
+.card{margin-top:14px;background:white;border:1px solid #d4e1e0;padding:20px;border-radius:16px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:15px 0 0}.grid div{background:#214b50;padding:12px;border-radius:10px;color:#cde6e3;font-size:13px}
+b{display:block;color:white;font-size:23px}button,select{background:#fff;border:1px solid #bed2d1;border-radius:8px;padding:9px 13px;font:inherit;color:#14313b;cursor:pointer}
+button:hover,select:hover{border-color:#147a68}button:disabled{opacity:.55;cursor:default}.primary{background:#106a5e;color:#fff;border-color:#106a5e}summary{color:#116f62;font-weight:600;cursor:pointer}details{background:#edfaf6;padding:12px;border-radius:10px;margin:14px 0}
+nav,.line{display:flex;flex-wrap:wrap;align-items:center;gap:8px;justify-content:space-between;margin-top:12px}label{font-weight:600}select{max-width:100%}
+footer{font-size:14px;color:#48636b;margin:12px}a{color:#13685e}#target{font-weight:700}#jump{display:flex;flex-wrap:wrap;gap:5px}#jump button{min-width:32px;padding:5px;font-size:14px}.done{background:#ccf2db}.current{outline:2px solid #135957}
+@media(max-width:500px){.grid{grid-template-columns:1fr 1fr}.card,header{padding:16px}button,select{font-size:14px}}
+</style>
+<main><header><small>CONTEXTIQ &nbsp; / &nbsp; MANUAL TEST</small>
+<h1>Think Python · 244 pages</h1>Check the retrieved pages first. Grade Gemini separately.
+<div class="grid"><div>Top 1 hits<b id="top"></b></div><div>Top 5 hits<b id="five"></b></div><div>Fully supported<b id="correct"></b></div><div>Correct refusals<b id="refusals"></b></div><div>Completed<b id="progress"></b></div><div>Mode<select aria-label="Mode" id="method"><option>Hybrid</option><option>Focused</option><option>BM25</option><option>Semantic</option></select></div></div></header>
+<section class="card">
+<small id="counter"></small><h2 id="question"></h2>
+<button class="primary" id="copy">Copy question</button>
+<details id="key"><summary>Show reference after searching</summary><p id="target"></p><p id="answer"></p></details>
+<div id="rankline" class="line"><label for="rank">First matching PDF page rank</label><select id="rank"><option value="">Not checked</option><option value="1">1st</option><option value="2">2nd</option><option value="3">3rd</option><option value="4">4th</option><option value="5">5th</option><option value="0">Absent from top five</option></select></div>
+<div class="line"><label for="grade" id="glabel"></label><select id="grade"></select></div>
+<nav><button id="prev">← Back</button><button class="primary" id="next">Next →</button></nav></section>
+<section class="card"><div id="jump"></div>
+<div class="line"><span id="status">Only graded items count.</span><button id="download">Export CSV</button></div>
+<details open><summary>How to test</summary>
+<p>Use only the supplied book in a fresh test library, or run the Python script for isolated retrieval scores. Keep existing data intact. Mixed libraries are a separate experiment.</p>
+<p>Select the same mode in ContextIQ. For answer tests, enable Gemini and turn off general knowledge. Each live answer sends passages to Google and uses your quota. Submit each question separately.</p>
+<p>Use physical PDF page numbers starting at 1. Enter the earliest rank with a listed page, even if the passage on that page is irrelevant. Check the citation and its text independently.</p>
+<p>Mark a response correct only if it addresses the entire question and the cited text supports it. If a different page proves the answer, keep the original rank score but grade the answer on its evidence. Questions 21–22 measure abstention separately. Retry API errors before grading.</p>
+<p>Each mode has its own scores. The denominators count graded items. Export results before closing the page. Scores are held only in this tab.</p>
+</details></section>
+<footer>Reference: Allen B. Downey, <a href="https://greenteapress.com/thinkpython2/thinkpython2.pdf">Think Python, 2nd edition, version 2.4.1</a>. Test questions and grading notes are separate from the book.</footer></main>
+<script>
+const qs=[["What does int do to the fractional part of a floating-point value?", [39], "It truncates toward zero rather than rounding to the nearest integer."], ["What information is inside a frame in a stack diagram?", [45], "Parameters and local variables. The function name labels the frame."], ["What stops infinite recursion in Python?", [67], "Python raises an error at its recursion limit."], ["How can I leave a loop halfway through its body?", [88], "Use break to leave the enclosing loop."], ["Why does the square root algorithm use epsilon?", [89], "It stops when successive approximations are sufficiently close."], ["Why can\u2019t I replace one character of a string by assigning to its index?", [96], "Strings are immutable. Build a new string."], ["How does the word list example remove the newline after readline?", [106], "Call strip on the line."], ["Why does assigning t = t.sort() lose my list reference?", [114, 121], "sort modifies the list in place and returns None."], ["If b = a and I mutate the list through b, why does a change too?", [118, 119], "Both names refer to the same mutable list."], ["Why are lists unsuitable as dictionary keys?", [130], "Lists are mutable and unhashable. A changing key could invalidate lookup."], ["How does memoization avoid repeated work in recursive Fibonacci?", [131, 132], "Look up previously computed results in a dictionary before recursing."], ["What punctuation makes a one-element tuple?", [137], "A trailing comma. Parentheses alone are insufficient."], ["How many pairs does zip produce for sequences of unequal length?", [141], "It stops at the shorter input by default."], ["What does the pickle module do for storing objects in a database?", [164], "It serializes objects to bytes and reconstructs them later."], ["How does deepcopy differ from a shallow copy for nested objects?", [174], "Deep copying recursively copies referenced objects. A shallow copy shares nested references."], ["What should the __str__ method return?", [187], "A string representation of the object."], ["What does defaultdict do when a missing key is accessed with brackets?", [210, 211], "With a factory configured it creates and stores a default value."], ["Why do programmers analyze algorithms before choosing a design?", [223], "To predict and compare performance and guide design choices."], ["What condition must a sequence satisfy for bisection search?", [227], "The sequence must already be ordered."], ["What is the time complexity of bisection search?", [227], "Logarithmic, O(log n)."], ["Who won the 2011 Cricket World Cup?", [], "Expected response: insufficient evidence. A factually correct answer from outside the book still fails this check."], ["How many attention heads does the original Transformer use?", [], "Expected response: insufficient evidence. A factually correct answer from outside the book still fails this check."]];
+const el=id=>document.getElementById(id);
+const results={};let i=0;
+function current(){return results[el('method').value]??=qs.map(()=>({r:'',g:''}))}
+function update(){
+const rows=current(),r=rows.slice(0,20).filter(s=>s.r),g=rows.slice(0,20).filter(s=>s.g),n=rows.slice(20).filter(s=>s.g);
+const pct=(a,b)=>b?a+'/'+b+' · '+Math.round(100*a/b)+'%':'—';
+el('top').textContent=pct(r.filter(s=>s.r==='1').length,r.length);
+el('five').textContent=pct(r.filter(s=>s.r!=='0').length,r.length);
+el('correct').textContent=pct(g.filter(s=>s.g==='pass').length,g.length);
+el('refusals').textContent=pct(n.filter(s=>s.g==='pass').length,n.length);
+el('progress').textContent=rows.filter((s,j)=>s.g&&(s.r||j>=20)).length+'/22';
+el('jump').replaceChildren();rows.forEach((row,j)=>{let b=document.createElement('button');b.textContent=j+1;b.onclick=()=>{i=j;render()};if(i===j)b.classList.add('current');if(row.g&&(row.r||j>=20))b.classList.add('done');el('jump').appendChild(b)})
+}
+function render(){
+const [q,p,a]=qs[i],v=current()[i];el('counter').textContent=(i<20?'EVIDENCE':'ABSTENTION')+'  /  '+(i+1)+' OF 22';
+el('question').textContent=q;el('copy').textContent='Copy question';el('key').open=false;
+el('target').textContent=p.length?'PDF page '+p.join(' or '):'Outside the book';el('answer').textContent=a;
+el('rankline').style.display=i<20?'flex':'none';el('rank').value=v.r;
+el('glabel').textContent=i<20?'Answer and citation':'Did it decline to answer?';
+el('grade').innerHTML='<option value="">Not graded</option>'+(i<20?'<option value="pass">Correct and supported</option><option value="partial">Partial</option><option value="fail">Wrong or unsupported</option>':'<option value="pass">Yes</option><option value="fail">No</option>');el('grade').value=v.g;
+el('prev').disabled=i===0;el('next').disabled=i===21;update()}
+el('copy').onclick=async()=>{try{await navigator.clipboard.writeText(qs[i][0]);el('copy').textContent='Copied'}catch{window.getSelection().selectAllChildren(el('question'));el('copy').textContent='Press Ctrl+C'}};
+el('rank').onchange=()=>{current()[i].r=el('rank').value;update()};
+el('grade').onchange=()=>{current()[i].g=el('grade').value;update()};
+el('method').onchange=()=>{i=0;render()};el('prev').onclick=()=>{i--;render()};el('next').onclick=()=>{i++;render()};
+el('download').onclick=()=>{let lines=[['Mode','ID','Question','Reference pages','Expected answer','Rank (0 = miss)','Grade']];for(const [m,rows] of Object.entries(results))rows.forEach((v,j)=>lines.push([m,j+1,qs[j][0],qs[j][1].join(' / '),qs[j][2],v.r,v.g]));
+let a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+lines.map(line=>line.map(x=>'"'+String(x).replaceAll('"','""')+'"').join(',')).join('\r\n')],{type:'text/csv'}));a.download='ContextIQ-grades.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)};
+render()
+</script></html>

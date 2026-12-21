@@ -1,0 +1,82 @@
+[
+  {
+    "question": "What are the four conditions for deadlock?",
+    "page": 1
+  },
+  {
+    "question": "How can a consistent lock order help?",
+    "page": 1
+  },
+  {
+    "question": "What does SJF select?",
+    "page": 2
+  },
+  {
+    "question": "Which policy gives each process a short turn?",
+    "page": 2
+  },
+  {
+    "question": "Explain a page fault.",
+    "page": 3
+  },
+  {
+    "question": "How are frames related to pages?",
+    "page": 3
+  },
+  {
+    "question": "Expand ACID.",
+    "page": 4
+  },
+  {
+    "question": "What ensures a transfer completes fully or rolls back?",
+    "page": 4
+  },
+  {
+    "question": "Why use a B+ tree?",
+    "page": 5
+  },
+  {
+    "question": "Why might an index slow down inserts?",
+    "page": 5
+  },
+  {
+    "question": "Explain 3NF.",
+    "page": 6
+  },
+  {
+    "question": "How can decomposition reduce update anomalies?",
+    "page": 6
+  },
+  {
+    "question": "Compare TCP and UDP.",
+    "page": 7
+  },
+  {
+    "question": "Which transport retries lost data?",
+    "page": 7
+  },
+  {
+    "question": "What is DNS TTL?",
+    "page": 8
+  },
+  {
+    "question": "How does a resolver avoid repeated domain lookups?",
+    "page": 8
+  },
+  {
+    "question": "What data structure does BFS use?",
+    "page": 9
+  },
+  {
+    "question": "How do I find a path with the fewest edges?",
+    "page": 9
+  },
+  {
+    "question": "Describe separate chaining.",
+    "page": 10
+  },
+  {
+    "question": "What happens if two keys share a bucket?",
+    "page": 10
+  }
+]

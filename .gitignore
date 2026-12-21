@@ -1,0 +1,17 @@
+.venv/
+venv/
+.env*
+!.env.example
+__pycache__/
+*.py[cod]
+.pytest_cache/
+qdrant_storage/
+*.csv
+!docs/*.csv
+*.pdf
+!CS-notes.pdf
+.streamlit/secrets.toml
+*.sqlite*
+benchmark-run.json
+*.zip
+.DS_Store

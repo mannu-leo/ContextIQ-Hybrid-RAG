@@ -1,0 +1,21 @@
+question,pages
+What are the four conditions for deadlock?,1
+How can a consistent lock order help?,1
+What does SJF select?,2
+Which policy gives each process a short turn?,2
+Explain a page fault.,3
+How are frames related to pages?,3
+Expand ACID.,4
+What ensures a transfer completes fully or rolls back?,4
+Why use a B+ tree?,5
+Why might an index slow down inserts?,5
+Explain 3NF.,6
+How can decomposition reduce update anomalies?,6
+Compare TCP and UDP.,7
+Which transport retries lost data?,7
+What is DNS TTL?,8
+How does a resolver avoid repeated domain lookups?,8
+What data structure does BFS use?,9
+How do I find a path with the fewest edges?,9
+Describe separate chaining.,10
+What happens if two keys share a bucket?,10
