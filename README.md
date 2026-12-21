@@ -1,4 +1,9 @@
 # ContextIQ
+![Python](https://img.shields.io/badge/Python-3.12-blue)
+![Streamlit](https://img.shields.io/badge/Streamlit-Frontend-red)
+![Qdrant](https://img.shields.io/badge/Qdrant-VectorDB-purple)
+![RAG](https://img.shields.io/badge/RAG-Hybrid-green)
+![Tests](https://github.com/mannu-leo/ContextIQ-Hybrid-RAG/actions/workflows/tests.yml/badge.svg)
 
 Search across PDFs, inspect the passages behind an answer, and compare retrieval methods on your own questions. The search engine runs locally using Python, Qdrant and FastEmbed. Gemini can optionally generate an answer with page references.
 
