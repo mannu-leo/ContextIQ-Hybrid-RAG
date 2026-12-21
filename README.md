@@ -7,6 +7,12 @@
 
 Search across PDFs, inspect the passages behind an answer, and compare retrieval methods on your own questions. The search engine runs locally using Python, Qdrant and FastEmbed. Gemini can optionally generate an answer with page references.
 
+## Demo
+
+Watch ContextIQ retrieve relevant passages, generate cited
+answers, and compare retrieval performance in 48 seconds.
+
+
 **A question that separates the methods**  
 For “Why are lists unsuitable as dictionary keys?” the reference page in *Think Python* is PDF page 130. BM25 missed it in its first five results. Semantic returned it first and Hybrid returned it second. [Inspect all 80 searches](docs/think-python.csv).
 
