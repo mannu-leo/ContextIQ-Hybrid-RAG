@@ -23,6 +23,8 @@ For “Why are lists unsuitable as dictionary keys?” the reference page in *Th
 
 ![ContextIQ sample benchmark, showing ranking and retrieval latency](docs/benchmark.png)
 
+![ContextIQ Hybrid RAG Search](docs/contextiq-search.png)
+
 ## Run locally
 
 Use Python 3.12 in a clean environment. From this repository's root on Windows PowerShell, run
