@@ -1,6 +1,5 @@
 
 
-https://github.com/user-attachments/assets/d7ed4bda-6c58-46c4-84fb-3bc847cb6e66
 
 # ContextIQ
 ![Python](https://img.shields.io/badge/Python-3.12-blue)
@@ -15,6 +14,8 @@ Search across PDFs, inspect the passages behind an answer, and compare retrieval
 
 Watch ContextIQ retrieve relevant passages, generate cited
 answers, and compare retrieval performance in 48 seconds.
+
+https://github.com/user-attachments/assets/d7ed4bda-6c58-46c4-84fb-3bc847cb6e66
 
 
 **A question that separates the methods**  
